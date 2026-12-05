@@ -206,6 +206,39 @@
       border-radius: 100px; font-size: 0.8rem;
     }
 
+
+    /* ─── EXPERIENCE ─── */
+    #experience { background: var(--surface); }
+    .experience-timeline { display: flex; flex-direction: column; gap: 1.5rem; }
+    .experience-card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 14px; padding: 2rem 2rem 2rem 2.5rem;
+      position: relative; overflow: hidden;
+      transition: border-color 0.2s, transform 0.2s;
+    }
+    .experience-card::before {
+      content: ''; position: absolute; left: 0; top: 0; bottom: 0;
+      width: 4px; background: var(--accent2); border-radius: 4px 0 0 4px;
+    }
+    .experience-card:hover { border-color: var(--accent); transform: translateX(6px); }
+    .experience-role {
+      font-family: var(--font-head); font-size: 1.25rem;
+      font-weight: 700; margin-bottom: 0.3rem;
+    }
+    .experience-company { color: var(--accent); font-weight: 500; }
+    .experience-meta { color: var(--muted); font-size: 0.88rem; margin-top: 0.6rem; }
+    .experience-list {
+      color: var(--muted); margin: 1rem 0 0 1.2rem;
+      font-size: 0.95rem;
+    }
+    .experience-list li { margin-bottom: 0.45rem; padding-left: 0.2rem; }
+    .experience-tags { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem; }
+    .experience-tag {
+      background: rgba(247,198,106,0.10); border: 1px solid rgba(247,198,106,0.25);
+      color: var(--accent2); padding: 0.25rem 0.75rem;
+      border-radius: 6px; font-size: 0.8rem;
+    }
+
     /* ─── SKILLS ─── */
     #skills { background: var(--surface); }
     .skills-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.5rem; }
@@ -349,6 +382,7 @@
   <ul class="nav-links">
     <li><a href="#about">About</a></li>
     <li><a href="#education">Education</a></li>
+    <li><a href="#experience">Experience</a></li>
     <li><a href="#skills">Skills</a></li>
     <li><a href="#projects">Projects</a></li>
     <li><a href="#certifications">Certifications</a></li>
@@ -475,6 +509,43 @@
       <span class="edu-badge">School</span>
     </div>
 
+  </div>
+</section>
+
+
+<!-- ─── EXPERIENCE ─── -->
+<section id="experience">
+  <div class="reveal">
+    <p class="section-label">Professional Experience</p>
+    <h2 class="section-title">Internship <span>Experience</span></h2>
+  </div>
+
+  <div class="experience-timeline reveal">
+    <div class="experience-card">
+      <div class="experience-role">Software QA Engineer Intern</div>
+      <div class="experience-company">IPage UMS</div>
+      <div class="experience-meta">August 2026 – November 2026 &nbsp;|&nbsp; Remote</div>
+
+      <ul class="experience-list">
+        <li>Performed manual testing of web applications across functional, UI, regression, and exploratory testing scenarios.</li>
+        <li>Tested web application modules and user workflows, identifying issues related to functionality, navigation, input validation, and data handling.</li>
+        <li>Designed and executed test cases, documented defects with clear reproduction steps and supporting evidence, and retested fixes.</li>
+        <li>Performed API testing using Postman, validating REST API endpoints, HTTP methods, response status codes, and JSON responses.</li>
+        <li>Tested Drone Simulator desktop software across available drones, locations, and scenarios to verify interface elements and application functionality.</li>
+      </ul>
+
+      <div class="experience-tags">
+        <span class="experience-tag">Manual Testing</span>
+        <span class="experience-tag">Functional Testing</span>
+        <span class="experience-tag">Regression Testing</span>
+        <span class="experience-tag">UI Testing</span>
+        <span class="experience-tag">Exploratory Testing</span>
+        <span class="experience-tag">Postman</span>
+        <span class="experience-tag">API Testing</span>
+        <span class="experience-tag">Defect Reporting</span>
+        <span class="experience-tag">Desktop Application Testing</span>
+      </div>
+    </div>
   </div>
 </section>
 
